@@ -1,4 +1,4 @@
-# Syntax语法
+# Syntax 语法
 All jCanvas methods are regular jQuery methods, and are used in the same manner. Calling a jCanvas method will apply to all canvas elements in the jQuery collection.  
 所有的jCanvas方法都使用的是jQuery方法的规则，它们使用相同的方式。调用一个jCanvas方法，会应用到jQuery集合中的所有canvas元素上。  
 
