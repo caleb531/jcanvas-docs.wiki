@@ -4,7 +4,7 @@ jCanvas中的路径，包括一个或多个连续的直线，圆弧，曲线，�
 
 ## Basic usage 基本用法 
 You can draw a path using the drawPath() method. It accepts a variable number of arguments which define the different kinds of subpaths within your path. These arguments are defined using p1, p2,p3, and so on (however many as desired).  
-你可以使用drawPath方法绘制一个路径。这接收可变数量的参数，这些参数定义了你所绘制路径内的不同类型的子路径。这些参数使用`p1`,`p2`,`p3`等待（想要多少写多少）来定义。  
+你可以使用`drawPath()`方法绘制一个路径。这接收可变数量的参数，这些参数定义了你所绘制路径内的不同类型的子路径。这些参数使用`p1`,`p2`,`p3`等待（想要多少写多少）来定义。  
 Note that for each of these subpath arguments, you must specify the type of the subpath (for instance, type: 'line').  
 注意，对于每段子路径参数来说，你必须指定子路径的类型（例如`type:’line’`）   
 
