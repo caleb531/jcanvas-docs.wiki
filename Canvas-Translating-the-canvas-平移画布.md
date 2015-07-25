@@ -61,7 +61,7 @@ $('canvas').translateCanvas({
 ```
 
 However, whenever you're done translating the canvas, you must restore the transformation using the restoreCanvas() method.  
-但无论何时你平移完画布之后，你必须恢复转换，使用restoreCanvas方法。  
+但无论何时你平移完画布之后，你必须恢复转换，使用`restoreCanvas()`方法。  
 
 ```javascript
 $('canvas').restoreCanvas({
