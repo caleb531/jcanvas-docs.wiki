@@ -1,11 +1,15 @@
-Images图像
+# Images 图像
+
+```javascript
 $('canvas').drawImage({
   source: 'images/fish.jpg',
   x: 150, y: 150
 });
+```
 
-Custom width/height 自定义宽高
+# Custom width/height 自定义宽高
 
+```javascript
 $('canvas').drawImage({
   source: 'images/fish.jpg',
   x: 50, y: 50,
@@ -13,33 +17,39 @@ $('canvas').drawImage({
   height: 100,
   fromCenter: false
 });
+```
 
-If you want to maintain proportions of an image, use the scale property (the scale is a multiple, with 1 as the baseline).
-如果你想保持图像的比例，就要使用scale属性（scale是个倍数，1是基本量）
+If you want to maintain proportions of an image, use the scale property (the scale is a multiple, with 1 as the baseline).  
+如果你想保持图像的比例，就要使用`scale`属性（`scale`是个倍数，1是基本量）  
 
+```javascript
 $('canvas').drawImage({
   source: 'images/fish.jpg',
   x: 150, y: 150,
   scale: 0.5
 });
+```
 
-Using an image element使用image元素
-You can also use an image DOM element as the value for the source property.
-你也可以使用一个图像的DOM元素作为source属性的值。
+## Using an image element 使用image元素
+You can also use an image DOM element as the value for the source property.  
+你也可以使用一个图像的DOM元素作为`source`属性的值。  
 
+```javascript
 $('canvas').drawImage({
   source: $('#fish')[0],
   x: 50, y: 50,
   width: 100,
   fromCenter: false
 });
+```
 
-The load event（调用完成）load事件
-In jCanvas, images are drawn asynchronously because they must load before they can be drawn. In some cases, this isn't an issue because the image loads fast enough, however this isn't always the case.
-在jCanvas中，图像的绘制是异步的，因为在绘制之前，它们必须调用。在某些情况中，这不是个问题，因为图像的调用足够快，但并非总是如此。
-To address this, jCanvas allows you to run a callback function once the image has loaded, using the load event.
-为了解决这个问题，jCanvas允许你使用load事件来在图像调用之后运行一次回调函数。
+## The load event（调用完成）load事件
+In jCanvas, images are drawn asynchronously because they must load before they can be drawn. In some cases, this isn't an issue because the image loads fast enough, however this isn't always the case.  
+在jCanvas中，图像的绘制是异步的，因为在绘制之前，它们必须调用。在某些情况中，这不是个问题，因为图像的调用足够快，但并非总是如此。  
+To address this, jCanvas allows you to run a callback function once the image has loaded, using the load event.  
+为了解决这个问题，jCanvas允许你使用`load`事件来在图像调用之后运行一次回调函数。  
 
+```javascript
 // Function for drawing an arc用来画圆弧的函数
 function arc() {
   $('canvas').drawArc({
@@ -50,17 +60,18 @@ function arc() {
   });
 }
 
-// Run the arc() function after the image has loaded在图像调用完后运行arc函数
+// Run the arc() function after the image has loaded 在图像调用完后运行arc函数
 $('canvas').drawImage({
   source: 'images/ladybug.jpg',
   x: 150, y: 150,
   load: arc
 });
+```
 
-Note that the load event fires when the image is initially drawn, but also when it is redrawn. Therefore, dragging the image (for example) will cause the load event to fire continuously (as you are dragging).
-注意，这个load事件是在图像初始化绘制完成之后才触发的，但重绘时也会触发。因此，拖拽图像（例如）会引发load事件的连续性触发（在你拖拽的时候）。
+Note that the load event fires when the image is initially drawn, but also when it is redrawn. Therefore, dragging the image (for example) will cause the load event to fire continuously (as you are dragging).  
+注意，这个`load`事件是在图像初始化绘制完成之后才触发的，但重绘时也会触发。因此，拖拽图像（例如）会引发`load`事件的连续性触发（在你拖拽的时候）。  
 
-# Cropping 修剪
+## Cropping 修剪
 Including the sx, sy, sWidth, or sHeight properties allows you to choose which section of the image to crop.  
 包含了`sx`，`sy`，`sWidth`或`sHeight`属性，可以让你选择修剪图像的哪个区域。  
 
