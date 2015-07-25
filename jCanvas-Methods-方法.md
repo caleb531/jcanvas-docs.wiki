@@ -14,9 +14,9 @@ animateLayerGroup( groupId, properties [, duration ] [, easing ] [, callback ] )
 animateLayerGroup( groupId, properties, options )  
 clearCanvas(properties) 清除画布  
 createGradient(properties) 创建过渡色  
-> Returns: CanvasGradient  
+_Returns: CanvasGradient_  
 createPattern(properties) 创建样式  
-> Returns: CanvasPattern  
+_Returns: CanvasPattern_  
 delayLayer(layerId [, duration ]) 延迟层  
 delayLayerGroup(groupId [, duration ]) 延迟层组  
 detectPixelRatio([ callback ]) 侦测像素比  
@@ -34,23 +34,23 @@ drawSlice(properties) 画扇形
 drawText(properties) 画文本  
 drawVector(properties) 画向量  
 getCanvasImage([ imageType ]) 获取画布上的图像  
-> Returns: String  
+_Returns: String_  
 getEventHooks() 获取事件钩子  
-> Returns: Object  
+_Returns: Object_  
 getLayer(layerId) 获取一个层  
-> Returns: Layer  
+_Returns: Layer_  
 getLayerGroup(groupId) 获取层组  
-> Returns: Layer  
+_Returns: Layer_  
 getLayerIndex(layerId) 获取层索引  
-> Returns: Number  
+_Returns: Number_  
 getLayers([ callback ]) 获取所有层  
-> Returns: Array  
+_Returns: Array_  
 jCanvas.extend(properties) 扩展  
-> Returns: Function  
+_Returns: Function_  
 measureText() 测量文本尺寸  
 measureText( properties )  
 measureText( layerId )  
-> Returns: Object  
+_Returns: Object_  
 moveLayer(layerId, groupName) 移动层  
 removeLayer(layerId) 删除层  
 removeLayerFromGroup(layerId, groupName) 将层从组中删除  
