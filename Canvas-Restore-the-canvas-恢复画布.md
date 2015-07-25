@@ -1,5 +1,5 @@
 # Restore the canvas 恢复画布
-# Restoring the transformation state 恢复转换状态
+## Restoring the transformation state 恢复转换状态
 The restoreCanvas() method restores the last saved transformation state of the canvas. The method usually works in conjunction with the saveCanvas() method.  
 `restoreCanvas()`方法可以恢复画布最后一次保存的转换状态。这个方法通常与`saveCanvas()`联用。  
 
