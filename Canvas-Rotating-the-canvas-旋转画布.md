@@ -1,0 +1,60 @@
+# Rotating the canvas 旋转画布
+## Rotating the canvas context 旋转画布语境
+The rotateCanvas() method rotates the canvas from the included point.  
+rotateCanvas方法将画布从一个（画布）包含的点（绕点）旋转（一定角度）  
+The x and y properties define the center of rotation.  
+属性x和y定义的是旋转的中心。  
+
+```javascript
+$('canvas').rotateCanvas({
+  rotate: 45,
+  x: 100, y: 100
+})
+.drawRect({
+  fillStyle: '#000',
+  x: 100, y: 100,
+  width: 100, height: 50
+})
+.restoreCanvas();
+```
+
+## Rotating an individual shape 旋转一个独立的图形
+Rather than rotating the entire canvas, you can rotate an individual shape using the rotate properties.
+不用旋转整个画布，你可以用rotate属性来旋转一个单独的形状。  
+
+```javascript
+// Rotate this rectangle by 30 degrees旋转矩形30度
+$('canvas').drawRect({
+  fillStyle: '#c33',
+  x: 200, y: 100,
+  width: 150, height: 80,
+  rotate: 30
+});
+```
+
+Please note that translating a shape changes its center of transformation (which will affect how the layer is rotated).  
+请注意，平移图形会改变它的变形中心（它会影响层的旋转）  
+
+## Layers 层
+Although it may seem slightly counterintuitive, the rotateCanvas() method can actually be drawn as a layer. This allows for applying canvas transformations when drawing layers. To do this, set the layer property to true, just as you would to make any other shape a layer. In addition, just as you can with any other type of layer, you can give this layer a name using the name property.  
+尽管这似乎有些违反直觉，但rotateCanvas方法实际上可以以一个层的方式被绘制。这个特点允许在绘制层时使用画布旋转。为了做到这点，要把layer属性设置为true，就像你把任意其它图形设置为层一样。再有，就像你在其它类型的层上（做的）那样，你可以使用name属性给这个层一个名称。  
+
+```javascript
+$('canvas').rotateCanvas({
+  layer: true,
+  name: 'rotate1'
+});
+```
+
+However, whenever you're done rotating the canvas, you must restore the transformation using the restoreCanvas() method.  
+但，无论何时你在旋转完画布后，你都必须要恢复转换（变形），使用restoreCanvas方法。  
+
+```javascript
+$('canvas').restoreCanvas({
+  layer: true
+});
+```
+
+## Notes 注意
+To revert to the canvas's previous state, call the restoreCanvas()method. However, you do not need to call this method when rotating an individual shape.   
+为了转化至画布之前的状态，我们要调用restoreCanvas方法，但在旋转单独的图形时不需要调用它。  
