@@ -1,7 +1,7 @@
 # Rotating the canvas 旋转画布
 ## Rotating the canvas context 旋转画布语境
 The rotateCanvas() method rotates the canvas from the included point.  
-rotateCanvas方法将画布从一个（画布）包含的点（绕点）旋转（一定角度）  
+`rotateCanvas()`方法将画布从一个（画布）包含的点（绕点）旋转（一定角度）  
 The x and y properties define the center of rotation.  
 属性`x`和`y`定义的是旋转的中心。  
 
