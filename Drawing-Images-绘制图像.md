@@ -7,7 +7,7 @@ $('canvas').drawImage({
 });
 ```
 
-# Custom width/height 自定义宽高
+## Custom width/height 自定义宽高
 
 ```javascript
 $('canvas').drawImage({
