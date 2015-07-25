@@ -1,7 +1,7 @@
 # Scaling the canvas 缩放画布
 ## Scaling the canvas context 缩放画布语境
 The scaleCanvas() method scales the canvas from the included point.  
-scaleCanvas方法将画布从（画布）包含的点（参照此点）进行缩放。  
+`scaleCanvas()`方法将画布从（画布）包含的点（参照此点）进行缩放。  
 
 ```javascript
 $('canvas').scaleCanvas({
@@ -18,7 +18,7 @@ $('canvas').scaleCanvas({
 
 ## The scale property（缩放）scale属性
 You can also set both the scaleX and scaleY properties using the scale property.  
-你也可以使用scale属性同时设置`scaleX`和`scaleY`属性。  
+你也可以使用`scale`属性同时设置`scaleX`和`scaleY`属性。  
 
 ```javascript
 $('canvas').scaleCanvas({
@@ -37,7 +37,7 @@ Rather than scaling the entire canvas, you can scale an individual shape using a
 不用缩放整个画布，你可以用这三个属性`scale`，`scaleX`，`scaleY`来缩放独立图形。  
 
 ```javascript
-// This square is scaled to be a rectangle这个正方形被缩放成矩形
+// This square is scaled to be a rectangle 这个正方形被缩放成矩形
 $('canvas').drawRect({
   fillStyle: '#36c',
   x: 200, y: 100,
@@ -50,7 +50,7 @@ $('canvas').drawRect({
 Although it may seem slightly counterintuitive, the scaleCanvas() method can actually be drawn as a layer. This allows for applying canvas transformations when drawing layers.  
 尽管这似乎有些违反直觉，但`scaleCanvas()`方法实际上可以被绘制为一个层。这个特点允许在绘制层时应用画布转换。  
 To do this, set the layer property to true, just as you would to make any other shape a layer. In addition, just as you can with any other type of layer, you can give this layer a name using the name property.  
-为了做到这点，要将layer属性设置为true，就像你将任意其它图形设置成层那样。再有，就像你在其它层上做的那样，你也可以给这个层用`name`属性定一个名字。  
+为了做到这点，要将`layer`属性设置为`true`，就像你将任意其它图形设置成层那样。再有，就像你在其它层上做的那样，你也可以给这个层用`name`属性定一个名字。  
 
 ```javascript
 $('canvas').scaleCanvas({
@@ -60,7 +60,7 @@ $('canvas').scaleCanvas({
 ```
 
 However, whenever you're done scaling the canvas, you must restore the transformation using the restoreCanvas() method.  
-但无论何时，你完成缩放画布之后，你都必须恢复转换，使用restoreCanvas方法。  
+但无论何时，你完成缩放画布之后，你都必须恢复转换，使用`restoreCanvas()`方法。  
 
 ```javascript
 $('canvas').restoreCanvas({
