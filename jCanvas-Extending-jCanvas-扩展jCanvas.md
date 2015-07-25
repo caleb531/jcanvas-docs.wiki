@@ -3,16 +3,22 @@ jCanvas provides a plugin API so you can create methods which integrate with jCa
 jCanvas提供了一个插件接口，这样你就可以创建你自己的方法，整合到jCanvas中。为了做到这点，要使用`jCanvas.extend()`方法。   
 The extend() method accepts one object containing three properties:   
 extend()方法接收一个对象，包含下边三个属性：   
+
 name: The name of the method you are creating   
 `name`：你要创建的方法的名称   
+
 type: Optional; the type of drawing, which jCanvas will recognize as a valid value for the type property.   
 `type`：可选，绘制的类型，jCanvas会将其识别为`type`属性的有效值。   
+
 props: Optional; the custom properties your method uses (and their default values). These properties will be merged into the arguments object (mentioned below) for use in your method's code.   
 `props`：可选，你方法使用的自定义属性（及它们的默认值）。这个属性会归并到参数对象当中（在下边会提到），然后使用到你方法的代码中。   
+
 fn: The function providing the plugin's functionality. It accepts two arguments:   
 `fn`：提供插件功能性的方法，它接收两个参数：   
-----The context of the canvas 画布语境（画笔）   
-----The parameters object the method will receive when called 方法被调用时接收到的参数   
+
+> The context of the canvas 画布语境（画笔）   
+> The parameters object the method will receive when called 方法被调用时接收到的参数   
+
 
 ```javascript
 $.jCanvas.extend({
@@ -87,16 +93,22 @@ $('canvas').drawHeart({
 ## API Methods 接口方法
 The jCanvas object ($.jCanvas) provides a few useful methods for integrating your methods with jCanvas. All of these methods accept the same three arguments: the canvas DOM element (this), the canvas context (ctx), and the parameters object (params).  
 jCanvas对象（$.jCanvas）提供了一些有用的方法，来将你的方法整合进jCanvas中。所有的这些方法都接收三个参数：画布的DOM元素（this），画布的语境（ctx）和参数对象（params）。  
+
 setGlobalProps():sets global canvas properties like `fillStyle`, `shadowColor`, etc.  
 `setGlobalProps()`：设置全局画布属性，像`fillStyle`，`shadowColor`等等  
+
 transformShape(): Enables shape transformation using the standard transformation properties (rotate, scale,translate).  
 `transformShape()`：启用形状转换，使用标准的转换属性（`rotate`，`scale`，`translate`）。  
+
 detectEvents(): Enables and detects jCanvas events for your custom path. The method accepts three arguments: Note that this method should be called at the end of your path.  
 `detectEvents()`：为你自定义的路径，启用并侦测jCanvas事件，方法接收三个参数：注意，这个方法应该在你路径的结尾才调用。  
+
 closePath(): Closes the current path, and fills/strokes it if the respective properties have been set. The method also enables masking for the path through the use of the mask property.  
 `closePath()`：关闭当前路径，并给它填充/描边（如果属性各自被设置了的话）。这个方法也启用了路径遮罩，通过`mask`属性来使用。  
+
 setCanvasFont(): Sets the font of the canvas context based on the fontStyle, fontSize, and fontFamily properties.  
 `setCanvasFont()`：调用画布语境使用的字体，基于`fontStyle`，`fontSize`和`fontFamily`属性。  
+
 measureText(): Augments the given parameter object with the calculated width and height of the text. Accepts an array of strings (representing lines of text) as a fourth argument.  
 `measureText()`：使用计算出来的文字的宽高，来增强给定的参数对象。接收字符串数组（代表文本的每一行）作为第四参数。  
 
