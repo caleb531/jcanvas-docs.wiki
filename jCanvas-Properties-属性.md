@@ -63,6 +63,8 @@ Methods: All drawing methods
 方法：所有的绘图方法  
 Values: 'source-over', 'source-in', 'source-out', 'source-atop', 'lighter','destination-over', 'destination-in','destination-out', 'destination-atop','copy', 'xor'  
 值：这没办法翻译了，看下边的教程图吧，图上先画蓝方块，后画红圆。  
+
+![摘自W3CSCHOOL上的混合模式图](http://a1.qpic.cn/psb?/V11cQArF3JVVsC/nqw3S9*HaO1TQFn1DciVkXFkC0V5ONY*wbI8Kao8R5g!/b/dGMAAAAAAAAA&bo=KwKXASsClwEFCSo!&rf=viewer_4)
  
 ### concavity 凹陷
 Description: How much a polygon's sides project in or out (the default is 0, so nothing projects)  
@@ -443,6 +445,8 @@ Methods: All drawing methods
 方法：所有绘图方法  
 Values: 'butt', 'square', 'round'  
 值：平的（不加端点），方形，圆形，加了端点的线比正常的线两头各长一点点  
+
+![摘自W3CSCHOOL上的strokeCap图](http://a1.qpic.cn/psb?/V11cQArF3JVVsC/Y2p7SRdb43ZFiok2jeFCPRhUagJZnozPg9kr85x2rog!/b/dGMAAAAAAAAA&bo=3ABNANwATQAFACM!&rf=viewer_4)
  
 ### strokeDash 笔触虚线
 Description: An array consisting of one or two numbers. The first number represents the length of each dash. The second number represents the spacing between each dash. If only one number is given, the implied second number is equal to the first.  
