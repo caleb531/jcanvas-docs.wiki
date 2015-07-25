@@ -112,7 +112,7 @@ Now, the sx and sy properties define the top-left corner of the crop region, as 
 现在，`sx`和`sy`属性定义的就是修剪区的左上角，就如同你期望的那样。  
 
 ## Images and Layers 图像与层  
-Beginning with version 13.04.05, image layers will always load completely before successive layers are drawn.
+Beginning with version 13.04.05, image layers will always load completely before successive layers are drawn.  
 从13.04.05版本开始，在绘制连续的层之前，图像层会完全调用。  
 
 ```javascript
