@@ -14,7 +14,7 @@ As a side note, you cannot accurately set a canvas's width and height via CSS; y
 作为侧面说明，你无法通过CSS来精确的设置画布的宽高，你只能通过画布元素的宽高属性来这么做（设置宽高）。   
 
 ## Importing jCanvas 引入jCanvas
-You also need to add jCanvas to your page somehow (usually a<script> element will do).   
+You also need to add jCanvas to your page somehow (usually a &lt;script&gt; element will do).   
 你也需要将jCanvas用某种方法加到你的页面上（通常用script元素就可以了）。   
 
 `<script src='jcanvas.min.js'></script>`
