@@ -14,7 +14,7 @@ $('canvas').translateCanvas({
 .restoreCanvas();
 ```
 
-# The translate property（平移）translate属性
+## The translate property（平移）translate属性
 You can also set both the translateX and translateY properties using the translate property.  
 你可以使用`translate`属性来同时设置`translateX`和`translateY`属性。  
 
