@@ -2,7 +2,7 @@
 An arc in jCanvas is, essentially, part of the rim of a circle (similar to the smile on a smiley-face).  
 jCanvas中的圆弧，本质上是圆圈的一部分（就像笑脸上的笑容一样）。  
 
-# Basic Usage 基本用法
+## Basic Usage 基本用法
 You can draw an arc using the drawArc() method. The size of an arc is determined by its start, end, and radius properties.  
 你可以用`drawArc()`方法来画一个圆弧，圆弧的大小取决于它的`start`，`end`和`radius`属性。  
 jCanvas considers zero degrees to lie due north of the arc (like the 12 on an analog clock).  
