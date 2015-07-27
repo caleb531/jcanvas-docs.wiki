@@ -52,7 +52,7 @@ $('canvas').getLayers(function(layer) {
 Note that the getLayers() method always returns an array, even for non-canvases.
 注意：getLayers方法总是返回数组，即使对于非画布来说。（应该是会返回空数组的意思）
 
-Retrieving layer groups访问层分组
+## Retrieving layer groups 访问层分组
 If you've defined the same group for a set of layers, you can get those layers using the getLayerGroup() method.  
 如果你给一些层定义了相同的分组的话，你可以使用`getLayerGroup()`方法来获取这些层。  
 
