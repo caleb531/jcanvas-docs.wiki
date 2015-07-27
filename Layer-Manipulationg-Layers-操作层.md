@@ -1,7 +1,7 @@
 # Manipulating Layers 操作层
 ## Setting layer properties 设置层属性
 Using the setLayer() method, you can set the properties of a layer. The method's arguments include:  
-使用setLayer方法，你可以给层设置属性，方法的参数包括：  
+使用`setLayer()`方法，你可以给层设置属性，方法的参数包括：  
 
 1.The name or index of the layer, or the layer itself  
 层的名称或索引，或层对象本身  
