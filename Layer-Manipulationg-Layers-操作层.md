@@ -52,7 +52,7 @@ $('canvas').setLayers({
 
 ## Setting layer group properties 设置层分组属性
 Using the setLayerGroup() method, you can set any properties of all layers in the group. The method accepts the same arguments as setLayer().  
-使用setLayerGroup方法，你可以设置组内所有层的任何属性。本方法接收与`setLayer()`相同的参数。  
+使用`setLayerGroup()`方法，你可以设置组内所有层的任何属性。本方法接收与`setLayer()`相同的参数。  
 Also note that this method does not automatically redraw the canvas.  
 还要注意，本方法不会自动重绘画布。  
 
