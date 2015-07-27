@@ -7,3 +7,5 @@ Thanks to Caleb the author of jCanvas giving me the chance to translate the docu
 No time to waste, let's study jCanvas together. If you find something wrong, please comment or reply.
 不浪费时间了，我们一起学习jCanvas吧。如果你发现错误，请评论或回复。
 
+
+如有错误或意见，请致信 vrbvillor@126.com 紫刃
