@@ -22,10 +22,10 @@ $('canvas').setLayer('myBox', {
 ```
 
 Note that the you can use the '+=' and '-=' strings to increment and decrement numbers, respectively.  
-注意，你可以使用+=和-=字符串，来分别增加或减少数值。  
+注意，你可以使用`+=`和`-=字`符串，来分别增加或减少数值。  
 
 You can also set properties on all layers using the setLayers()method.  
-你也可以使用setLayers方法来设置所有层上的属性。  
+你也可以使用`setLayers()`方法来设置所有层上的属性。  
 
 ```javascript
 // Set properties of all layers 设置所有层的属性
