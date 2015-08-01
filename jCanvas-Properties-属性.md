@@ -220,6 +220,13 @@ Methods: All drawing methods
 Values: 0  
 值：false, true  
 
+### intersects 交集
+Description: A read-only layer property which is true if the cursor coordinates lie within the layer and false when they do not   
+描述：一个只读的属性，如果指针坐标位于层内的时候为`true`，否则为`false`   
+Methods: All drawing methods   
+方法：所有绘图方法   
+Values: false   
+
 ### layer 层
 Description: If the jCanvas drawing to be drawn should also be added as a layer  
 描述：要绘制的内容是否以层的形式添加上去  
@@ -307,11 +314,17 @@ Methods: pattern()
 Values: 'repeat', 'repeat-x', 'repeat-y', 'no-repeat'  
 值：重复，横向重复，纵向重复，不重复  
 
-### respectAlign 某方面对齐
+### respectAlign 某方向对齐
 Description: Ensures that the text's (x, y) coordinates are in line with either the left or right margin (depending of the value of the align property)  
 描述：确定文本的x,y坐标与左边缘或右边缘一致（取决于align属性的值）  
 Methods: drawText()  
 Values: true, false  
+
+### restrictDragToAxis 拖拽与轴线对齐
+Description: Restricts the dragging of a layer to the specified axis   
+限制层的拖拽与指定轴对齐   
+Methods: pattern()   
+Values: null, 'x', 'y'   
 
 ### rotate 旋转角
 Description: The angle at which a polygon is rotated  
