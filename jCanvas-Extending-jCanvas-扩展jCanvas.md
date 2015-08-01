@@ -46,6 +46,8 @@ $.jCanvas.extend({
   fn: function(ctx, params) {
     // Just to keep our lines short 只是为了保持代码行简短
     var p = params;
+    // Enable layer transformations like scale and rotate 启用层转换，如缩放/旋转等
+    $.jCanvas.transformShape(this, ctx, p);
     // Draw heart画心
     ctx.beginPath();
     ctx.moveTo(p.x, p.y + p.radius);
