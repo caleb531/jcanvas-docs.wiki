@@ -107,6 +107,27 @@ $('canvas')
 }, 500);
 ```
 
+### Running a function at every step 在动画每步运行一个函数 
+
+Just like jQuery, the `animateLayer()` method in jCanvas supports an alternate syntax for providing additional options (like a `step` callback).  
+就像jQuery那样，jCanvas中的`animateLayer()`方法支持一种替代语法，用来提供附加的操作（像`step`回调那样）  
+
+```javascript
+$('canvas').animateLayer('myBox', {
+  x: 200
+}, {
+  duration: 1000,
+  easing: 'swing',
+  step: function (now, fx, layer) {
+    // do something for each step of the animation
+  },
+  complete: function (layer) {
+    // still do something at end of animation
+  }
+
+});
+```
+
 ## Stopping animation 停止动画
 Similar to jQuery's stop() method, you can stop any layer animation in progress by calling the stopLayer() method.  
 与jQuery的`stop`方法类似，你可以通过调用`stopLayer()`方法来在任意层的动画过程当中停止动画。  
@@ -140,8 +161,12 @@ You can also delay animation for all layers in a group using the delayLayerGroup
 `$('canvas').delayLayerGroup('myGroup', 500);`
 
 ## Notes 注意
+```html 
+<!--  此段已删
 The syntax for the animateLayer() method is almost identical to jQuery's animate() method. Therefore, callback functions such as step are still available for use.  
 `animateLayer()`方法的语法，与jQuery的`animate`方法完全一致。因此，回调函数例如`step`仍然可用。  
+-->  
+```
 Multiple animateLayer() calls can be queued up rather than using multiple callback functions.  
 多重的`animateLayer()`调用是队列起来的，而不是使用多重回调函数。  
 The callback parameter for the animateLayerGroup() method will run when each layer in the group finishes animating.  
