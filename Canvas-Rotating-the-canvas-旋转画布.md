@@ -57,4 +57,4 @@ $('canvas').restoreCanvas({
 
 ## Notes 注意
 To revert to the canvas's previous state, call the restoreCanvas()method. However, you do not need to call this method when rotating an individual shape.   
-为了转化至画布之前的状态，我们要调用`restoreCanvas()`方法，但在旋转单独的图形时不需要调用它。  
+为了转化至画布之前的状态，我们要调用[`restoreCanvas()`](https://github.com/caleb531/jcanvas-docs/wiki/Canvas-Restore-the-canvas-%E6%81%A2%E5%A4%8D%E7%94%BB%E5%B8%83)方法，但在旋转单独的图形时不需要调用它。  
