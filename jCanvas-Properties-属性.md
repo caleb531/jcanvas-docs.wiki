@@ -144,6 +144,14 @@ Methods: All drawing methods
 Values: 'transparent', any valid color string  
 值：透明，任何可用的颜色值字符串  
 
+### flipArcText 翻转弧形文本
+Description: Indicates if the arc text is to be flipped such that it would be readable if curved upward like a smile (normally, the text would be upside-down in that case)  
+描述：代表弧线文本是否被翻转，这样就可以读到，弧线是否为向上的笑容式的曲线（通常，文本会以颠倒的形式显示）  
+Methods: `drawText()` (only when a `radius` is supplied, implying arc text)  
+方法：`drawText()`（仅当提供了`radius`属性时，可以用到弧形文本上）  
+Values: `false`, `true`  
+值：`false`和`true`  
+
 ### fn 回调函数
 Description: A callback function  
 描述：一个回调函数  
