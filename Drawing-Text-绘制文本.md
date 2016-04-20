@@ -223,4 +223,36 @@ $('canvas').drawText({
 
 Technically speaking, the value of the letterSpacing property represents a multiple of pi, which in turn represents the angular distance between each letter. For example, a value of 0.05 implies that each character is 9 degrees apart (0.05π is equivalent to 9°)  
 从技术上来说，`letterSpacing`属性的值代表的是`pi`的倍数，相应代表了每个字母之间的角度距离，例如，值0.05意味着每个字符之间分离9度（0.05π 等于 9°）。  
- 
+
+### Flipping arc text 翻转弧线文本
+
+Sometimes, you may wish to orient the text such that it curves upward (like a smile). Normally, attempting to do so will yield undesirable flipped text.  
+有时，你或许想要调整文本，让它弧线向上（像个笑容一样）。通常有人会（像下边这样）这么做，但会产生出非预期之内（形状的）翻转文本。  
+
+```javascript
+$('canvas').drawText({
+  fillStyle: '#c33',
+  fontFamily: 'Ubuntu, sans-serif',
+  fontSize: 18,
+  text: 'THIS IS THE FIRST LINE\nTHIS IS THE SECOND LINE\nTHIS IS THE THIRD LINE',
+  x: 160, y: 200,
+  radius: 150,
+  rotate: 180
+});
+```
+
+However, you can set the `flipArcText` property to `true` and the text will be flipped to be readable again.   
+但，你可以设置`flipArcText`属性为`true`，来使文本在翻转之后，仍然可读。  
+
+```javascript
+$('canvas').drawText({
+  fillStyle: '#c33',
+  fontFamily: 'Ubuntu, sans-serif',
+  fontSize: 18,
+  text: 'THIS IS THE FIRST LINE\nTHIS IS THE SECOND LINE\nTHIS IS THE THIRD LINE',
+  x: 160, y: 200,
+  radius: 150,
+  rotate: 180,
+  flipArcText: true
+});
+``` 
