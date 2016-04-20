@@ -111,19 +111,25 @@ $('canvas').drawImage({
 Now, the sx and sy properties define the top-left corner of the crop region, as you might expect.  
 现在，`sx`和`sy`属性定义的就是修剪区的左上角，就如同你期望的那样。  
 
-## Images and Layers 图像与层  
+## Images and Layers 图像与层
+```html  
+<!--本段已删除
 Beginning with version 13.04.05, image layers will always load completely before successive layers are drawn.  
 从13.04.05版本开始，在绘制连续的层之前，图像层会完全调用。  
+-->
+```
+Beginning with version 13.04.05, image layers will always load completely before successive layers are drawn, as long as you use `addLayer()` in conjunction with `drawLayers()`:   
+从13.04.15版本开始，图像层恒在成功绘制层之前被完全调用，只要你使用了`addLayer()`紧连一个`drawLayers()`方法的话：   
 
 ```javascript
-$('canvas').drawImage({
-  layer: true,
+$('canvas').addLayer({
+  type: 'image',
   source: 'images/big-fish.jpg',
   x: 150, y: 150,
   width: 200, height: 125
 })
-.drawArc({
-  layer: true,
+.addLayer({
+  type: 'arc',
   fillStyle: '#69f',
   strokeStyle: '#000',
   strokeWidth: 2,
