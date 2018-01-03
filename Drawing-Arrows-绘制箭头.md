@@ -1,24 +1,24 @@
 # Arrows 箭头
 You can draw arrows in the same way you draw lines or curves, except that you must provide some arrow-specific properties.  
-你可以用画直线或曲线的方法来画箭头，但必须要提供一些箭头的特异性属性。  
+你可以用画直线或曲线的方法来画箭头，但必须要提供一些箭头特有的属性。  
 
 ## Basic Usage 基本用法
 There are four basic properties which you can use to add an arrow to an existing path:    
 下边是四个基本属性，用来给已存在的路径添加箭头：  
   
-startArrow: A boolean indicating if an arrow is drawn at the start point of the path  
+`startArrow`: A boolean indicating if an arrow is drawn at the start point of the path  
 `startArrow`：布尔值，代表箭头是否在路径的起始点绘制。  
 
-endArrow: A boolean indicating if an arrow is drawn at the end point of the path  
+`endArrow`: A boolean indicating if an arrow is drawn at the end point of the path  
 `endArrow`：布尔值，代表箭头是否在路径的终止点绘制。  
 
-arrowAngle: The angle between the two tips of the angle (optional; defaults to 90)  
+`arrowAngle`: The angle between the two tips of the angle (optional; defaults to `90`)  
 `arrowAngle`：角度，箭头的两个边的夹角（可选，默认为90度）  
 
-arrowRadius: A number indicating the length of each tip of the arrow (required)  
+`arrowRadius`: A number indicating the length of each tip of the arrow (required)  
 `arrowRadius`：数字，代表箭头每个边的长度（必须）  
 
-Note that you are not required to specify both the startArrow and endArrow properties. However, you must specify one or the other, and you may specify both.  
+Note that you are not required to specify both the `startArrow` and `endArrow` properties. However, you must specify one or the other, and you may specify both.  
 注意，你不必同时定义`startArrow`和`endArrow`属性，但你必须指定一个或另一个，也可以两个都指定。  
 
 ### Lines 线
