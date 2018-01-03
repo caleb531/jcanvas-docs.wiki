@@ -69,7 +69,7 @@ $('canvas').restoreCanvas({
 ```
 
 ## Notes 注意
-The scaleX and scaleY values are multiples of the canvas's current width/height (i.e. 1 is the baseline).
+The `scaleX` and `scaleY` values are multiples of the canvas's current width/height (i.e. 1 is the baseline).
 `scaleX`和`scaleY`的值，是画布当前宽高的倍数（即1是基本）。  
-To revert to the canvas's previous state, call the restoreCanvas() method. However, you do not need to call this method when scaling an individual shape.  
+To revert to the canvas's previous state, call the `restoreCanvas()` method. However, you do not need to call this method when scaling an individual shape.  
 为了转换到画布之前的状态，要调用[`restoreCanvas()`](https://github.com/caleb531/jcanvas-docs/wiki/Canvas-Restore-the-canvas-%E6%81%A2%E5%A4%8D%E7%94%BB%E5%B8%83)方法。但在缩放独立图形之后不需要调用它。  
