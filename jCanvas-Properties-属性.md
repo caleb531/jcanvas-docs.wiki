@@ -5,13 +5,13 @@ These are descriptions of every jCanvas property, their supported methods, and t
 ### align 对齐
 Description: The horizontal alignment of the text to be drawn  
 描述：要绘制的文本的水平对齐方式  
-Methods: drawText()  
+Methods: drawText()    
 Values: 'center', 'left', 'right', 'start','end'  
 值：居中，左，右，起始，终止  
 
 ### arrowAngle 箭头角度
 Description: The measure of the angle formed from the left tip of the arrow to the right tip  
-描述：角度的大小，从箭头的左末端到箭头的右末端  
+描述：角度的大小，从箭头的左末端到箭头的右末端形成的角  
 Methods: drawLine(), drawQuadratic(),drawBezier()  
 Values: 90, any number  
 值：90，任意数字  
@@ -19,13 +19,13 @@ Values: 90, any number
 ### arrowRadius 箭头半径
 Description: The length of each tip of an arrow  
 描述：箭头每个末端的长度  
-Methods: drawLine(), drawQuadratic(),drawBezier()  
+Methods: drawLine(), drawQuadratic(), drawBezier()  
 Values: 0, any number  
 值：0，任意数字  
 
 ### autosave 自动保存
-Description: If transforming the canvas (with a method such as scaleCanvas()) automatically saves the canvas state. Please note that this also applies to usage of the mask property.  
-描述：如果对画布变形（使用诸如scaleCanvas()等的方法）时，会自动保存画布状态，请注意，本参数也会应用到mask属性的使用上。  
+Description: If transforming the canvas (with a method such as `scaleCanvas()`) automatically saves the canvas state. Please note that this also applies to usage of the `mask` property.  
+描述：是否在对画布变形（使用诸如`scaleCanvas()`等的方法）时，自动保存画布状态，请注意，本参数也会应用到mask属性的使用上。  
 Methods: All drawing methods  
 方法：所有的绘图方法  
 Values: true, false  
@@ -39,7 +39,7 @@ Values: 'middle', 'top', 'hanging','alphabetic', 'ideographic', 'bottom'
 
 ### bringToFront 置于顶级（拿到最前边）
 Description: If a draggable layer will come to the front (above all other layers) when dragged  
-描述：当一个可拖拽层被拖拽时，它会来到最前边（在所有其它层之上）  
+描述：当一个可拖拽层被拖拽时，它是否会跑到最前边（在所有其它层之上）  
 Methods: All drawing methods  
 方法：所有的绘图方法  
 Values: false, true  
@@ -57,8 +57,8 @@ Methods: drawArc(), drawLine(),drawQuadratic(), drawBezier()
 Values: false, true  
 
 ### compositing 混合模式（是路径混合模式不是颜色的）
-Description: How shapes are drawn on top of one another. For examples of the possible values, visit Mozilla's examples page  
-描述：形状如何绘制到其它形状的上边，访问链接以获取可能的值（W3SCHOOLS上也有，而且是图片跟文字的，很容易理解）  
+Description: How shapes are drawn on top of one another. For examples of the possible values, visit [Mozilla's examples page](https://developer.mozilla.org/samples/canvas-tutorial/6_1_canvas_composite.html)  
+描述：形状如何绘制到其它形状的上边，访问链接以获取可能的值（W3SCHOOLS上也有，[点击查看这一页](http://www.runoob.com/tags/canvas-globalcompositeoperation.html)，而且是图片跟文字的，很容易理解）  
 Methods: All drawing methods  
 方法：所有的绘图方法  
 Values: 'source-over', 'source-in', 'source-out', 'source-atop', 'lighter','destination-over', 'destination-in','destination-out', 'destination-atop','copy', 'xor'  
@@ -81,17 +81,25 @@ Values: 0, any number
 值：0，任意数字  
 
 ### cropFromCenter 从中心修剪
-Description: If the sx and sy properties (for an image's cropping region) lie at the center point of the region  
+Description: If the `sx` and `sy` properties (for an image's cropping region) lie at the center point of the region  
 描述：（图像修剪区域用的）sx及sy属性是否位于区域的中心点处  
 Methods: drawImage()  
 Values: true, false  
 
 ### crossOrigin 跨域调用（允许别的网站调用本网站上的资源）
-Description: Corresponds to the crossOrigin property on images and patterns  
-描述：对应图像（image）及样式（pattern）元素上的crossOrigin属性  
+Description: Corresponds to the `crossOrigin` property on images and patterns  
+描述：对应图像（image）及样式（pattern）元素上的`crossOrigin`属性  
 Methods: drawImage(), createPattern()  
 Values: '', 'anonymous', 'use-credentials'  
 值：空，匿名，使用证书  
+
+### cursors 鼠标形状
+Description: Displays a specific cursor when a particular layer event fires.   
+描述：当一个特定的层有事件触发时，显示为一种指定的鼠标指针形状
+Methods: All drawing methods   
+方法：所有绘图方法   
+Values: An object where the keys are event names and the values are valid CSS cursor values. For examples of each cursor value, visit [Mozilla’s example page](https://developer.mozilla.org/en-US/docs/Web/CSS/cursor)   
+值：一个对象，其中键是事件名称，值是可用的CSS鼠标样式值。例如，每种鼠标形状请参照Mozilla的示例页面。  
 
 ### data 数据
 Description: An object that can store any user-defined data for a jCanvas layer  
