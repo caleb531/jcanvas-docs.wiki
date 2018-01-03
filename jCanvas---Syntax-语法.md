@@ -22,7 +22,7 @@ Most numeric property values are measured in pixels, although some are relative 
 大部分的数字型属性值，都以像素来衡量（为单位），尽管有些是与其它属性相关的值。任意属性的描述通常都会在必要时，提及这些特殊情况。  
 
 ## Chaining 链式结构  
-Most jCanvas methods support chaining for cleaner and faster code.  
+Most jCanvas methods support [chaining](http://tobiasahlin.com/blog/quick-guide-chaining-in-jquery/) for cleaner and faster code.  
 大部分的jCanvas方法都支持链式结构，以使代码更清晰，更快捷。  
 
 ```javascript
