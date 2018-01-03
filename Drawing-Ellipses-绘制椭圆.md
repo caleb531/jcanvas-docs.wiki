@@ -1,5 +1,5 @@
 # Ellipses 椭圆
-An ellipse in jCanvas is, essentially, an elongated circle. The size of an ellipse is determined by its width and height properties.  
+An ellipse in jCanvas is, essentially, an elongated circle. The size of an ellipse is determined by its `width` and `height` properties.  
 jCanvas中的椭圆，实质上是一个加长了的圆。椭圆的尺寸取决于它的`width`和`height`属性。  
 
 ## Basic Usage 基本用法
