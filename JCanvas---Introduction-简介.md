@@ -20,7 +20,7 @@ You also need to add jCanvas to your page somehow (usually a `<script>` element 
 `<script src='jcanvas.min.js'></script>`
 
 ## Drawing 绘制
-HTML5 provides [a native JavaScript API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) for drawing on the canvas. However, we will be using jCanvas instead.
-HTML5提供了一个本地JS接口，用来在画布上绘图。但我们要使用jCanvas代替。
-Using jCanvas requires basic knowledge of [using jQuery](http://docs.jquery.com/Tutorials:How_jQuery_Works).
-使用jCanvas需要掌握使用jQuery的基本知识。
+HTML5 provides [a native JavaScript API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) for drawing on the canvas. However, we will be using jCanvas instead.   
+HTML5提供了一个本地JS接口，用来在画布上绘图。但我们要使用jCanvas代替。  
+Using jCanvas requires basic knowledge of [using jQuery](http://docs.jquery.com/Tutorials:How_jQuery_Works).    
+使用jCanvas需要掌握使用jQuery的基本知识。   
