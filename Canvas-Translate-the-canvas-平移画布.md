@@ -1,5 +1,5 @@
 # Translate Canvas 平移画布
-The translateCanvas() method translates the canvas by the given values.  
+The `translateCanvas()` method translates the canvas by the given values.  
 `translateCanvas()`方法将画布以给定的值平移。  
 
 ```javascript
@@ -14,8 +14,8 @@ $('canvas').translateCanvas({
 .restoreCanvas();
 ```
 
-## The translate property（平移）translate属性
-You can also set both the translateX and translateY properties using the translate property.  
+## The `translate` property（平移）`translate`属性
+You can also set both the `translateX` and `translateY` properties using the `translate` property.  
 你可以使用`translate`属性来同时设置`translateX`和`translateY`属性。  
 
 ```javascript
@@ -48,9 +48,9 @@ Please note that translating a shape changes its center of transformation (which
 请注意，平移图形会改变它的转换（变形）中心（会影响层的旋转）。  
 
 ## Layers 层
-Although it may seem slightly counterintuitive, the translateCanvas() method can actually be drawn as a layer. This allows for applying canvas transformations when drawing layers.  
+Although it may seem slightly counterintuitive, the `translateCanvas()` method can actually be drawn as a layer. This allows for applying canvas transformations when drawing layers.  
 尽管这似乎有些违反直觉，但translateCanvas方法实际上可以绘制为一个层。这个特点允许在绘制层时应用画布转换。  
-To do this, set the layer property to true, just as you would to make any other shape a layer. In addition, just as you can with any other type of layer, you can give this layer a name using the nameproperty.  
+To do this, set the `layer` property to `true`, just as you would to make any other shape a layer. In addition, just as you can with any other type of layer, you can give this layer a name using the `name` property.  
 为了达到这点，要设置`layer`属性为`true`，就像你将任意其它图形转化成层一样。再有，就像你对其它类型的层做的那样，你也可以使用`name`属性给它命名。  
 
 ```javascript
@@ -60,7 +60,7 @@ $('canvas').translateCanvas({
 });
 ```
 
-However, whenever you're done translating the canvas, you must restore the transformation using the restoreCanvas() method.  
+However, whenever you're done translating the canvas, you must restore the transformation using the `restoreCanvas()` method.  
 但无论何时你平移完画布之后，你必须恢复转换，使用`restoreCanvas()`方法。  
 
 ```javascript
@@ -70,5 +70,5 @@ $('canvas').restoreCanvas({
 ```
 
 ## Notes 注意
-To revert to the canvas's previous state, call the restoreCanvas()method. However, you do not need to call this method when translating an individual shape.  
+To revert to the canvas's previous state, call the `restoreCanvas()` method. However, you do not need to call this method when translating an individual shape.  
 为了转换回画布之前的状态，要调用[`restoreCanvas()`](https://github.com/caleb531/jcanvas-docs/wiki/Canvas-Restore-the-canvas-%E6%81%A2%E5%A4%8D%E7%94%BB%E5%B8%83)方法。但在平移独立图形之后不需要调用它。  
