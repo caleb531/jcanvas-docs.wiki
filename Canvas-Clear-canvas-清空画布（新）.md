@@ -1,14 +1,12 @@
 ## Clear Canvas 清空画布
 
-This `clearCanvas()` clears all or any part of the canvas. Note that this method *cannot* be used on jCanvas layers.  
-这个`clearCanvas()`命令会清除画布上所有或任意部分（的内容）。注意这个方法 *不能* 被使用在jCanvas的层上。  
-
-This `clearCanvas()` clears all or any part of the canvas.
+This `clearCanvas()` clears all or any part of the canvas.   
+这个`clearCanvas()`命令会清除画布上所有或任意部分（的内容）。   
   		  
 ### A note about layers 层的注意事项  
 
 This method is *not* meant to be used if you are using the jCanvas Layer API, because the API handles redrawing for you in many cases, and so if you try to clear the canvas. you layers will eventually be redrawn by jCanvas when it deems necessary.  
-这个方法并不意味着，你要是使用了jCanvas层接口的话就要使用它，因为接口在许多种情况下都为你处理了重绘制操作，当然如果你想的话也可以试试清空画布。你的某些层，如果jCanvas视它们为必需时，最终绘制它们。   
+这个方法并不意味着，你要是使用了jCanvas层接口的话就要使用它，因为接口在许多种情况下都为你处理了重绘制操作，当然如果你想的话也可以试试清空画布。你的某些层，如果jCanvas视它们为必需时，最终会绘制它们。   
 
 If you want to hide a layer temporarily, use `setLayer()` to set the layer's `visible` property, then call `drawLayers()`:  
 如果你想暂时隐藏一个层，使用`setLayer()`来把这个层的`visible`属性设置一下，然后再调用`drawLayers()`   
@@ -38,7 +36,7 @@ $("canvas").clearCanvas()
 
 ### Clear a Section 清除一部分
 
-Clearing a section works in the same way as [drawing a rectangle](rectangles.md), with the rectangle being drawn from its center (by default).  
+Clearing a section works in the same way as [drawing a rectangle](https://projects.calebevans.me/jcanvas/docs/rectangles/), with the rectangle being drawn from its center (by default).  
 清除一部分的工作方法与[画矩形](rectangle.md文件)一样，使用一个（默认）从其中心开始绘制的矩形（作为参数）。
 
 ```javascript
