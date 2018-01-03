@@ -3,14 +3,14 @@
 A quadratic curve consists of three components:  
 一个二次曲线包含三个要素：  
 
-**1.**A start point (x, y)  
+1.A start point (x, y)  
 一个起始点(x,y)  
-**2.**A control point to make the curve (cx, cy)  
+2.A control point to make the curve (cx, cy)  
 一个控制点，来制作曲线(cx,cy)  
-**3.**An end point which becomes the next start point (x, y)  
+3.An end point which becomes the next start point (x, y)  
 一个终止点，作为下个起始点(x,y)  
 
-You can draw one or more contiguous quadratic curves using the drawQuadratic() method.  
+You can draw one or more contiguous quadratic curves using the `drawQuadratic()` method.  
 你可以使用`drawQuadratic()`方法绘制一个或多个连续的二次曲线。  
 
 ```javascript
@@ -36,7 +36,7 @@ A Beziér curve consists of four components:
 **4.**An end point which becomes the next start point (x, y)  
 一个终止点，作为下一个起始点(x,y)  
 
-You can draw one or more contiguous Bézier curves using the drawBezier() method.  
+You can draw one or more contiguous Bézier curves using the `drawBezier()` method.  
 你可以使用`drawBezier()`方法绘制一个或多个连续的贝塞尔曲线。  
 
 ```javascript
