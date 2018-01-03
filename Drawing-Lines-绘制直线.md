@@ -3,8 +3,8 @@ A line path in jCanvas is, essentially, one or more contiguous line segments.
 jCanvas中的直线路径，实质上是一个或多个连续的线段。  
 
 ## Basic Usage 基本用法
-You can draw a line path using the drawLine() method. Coordinates are defined using x1, y1, x2, y2, and so on (as many as necessary).  
-你可以用drawLine方法来画一个直线路径，坐标使用`x1`,`y1`,`x2`,`y2`等等（要多少写多少）来定义。  
+You can draw a line path using the `drawLine()` method. Coordinates are defined using `x1`, `y1`, `x2`, `y2`, and so on (as many as necessary).  
+你可以用`drawLine`方法来画一个直线路径，坐标使用`x1`,`y1`,`x2`,`y2`等等（要多少写多少）来定义。  
 
 ```javascript
 $('canvas').drawLine({
@@ -18,7 +18,7 @@ $('canvas').drawLine({
 ```
 
 ## Closing a line path 闭合直线路径
-You can, optionally, close a line path, which will connect its start and end points with an extra line. To do so, use the closed property.  
+You can, optionally, close a line path, which will connect its start and end points with an extra line. To do so, use the `closed` property.  
 你可以选择闭合一个直线路径，这会使它的起始点和终止点，使用一个额外的直线来连接。为了做到这点，请使用`closed`属性。  
 
 ```javascript
@@ -50,7 +50,7 @@ $('canvas').drawLine({
 ```
 
 ## Plotting an array of points 绘制点数组  
-If you wish to utilize an array containing your points, you can easily construct the drawLine() object using a loop.  
+If you wish to utilize an array containing your points, you can easily construct the `drawLine()` object using a loop.  
 如果你想要使用一个包含了点的数组，你可以很容易地使用循环来构造`drawLine()`对象。
 
 ```javascript
@@ -80,9 +80,9 @@ $('canvas').drawLine(obj);
 ```
 
 ## Dashed lines 虚线
-Browsers began recently adopting the ability to create dashed lines. To do so in jCanvas, specify the strokeDash and strokeDashOffset properties.  
+Browsers began recently adopting the ability to create dashed lines. To do so in jCanvas, specify the `strokeDash` and `strokeDashOffset` properties.  
 浏览器最近开始采用创建虚线的能力，为了在jCanvas中做到这点，请指定`strokeDash`和`strokeDashOffset`属性。  
-The strokeDash property accepts an array of one or two numbers, and the strokeDashOffset property accepts a single number. See the Properties page for specific usage details.  
+The `strokeDash` property accepts an array of one or two numbers, and the `strokeDashOffset` property accepts a single number. See the [Properties](https://projects.calebevans.me/jcanvas/docs/properties/) page for specific usage details.  
 `strokeDash`属性接收一个数组，数组中可以有一或两个数字，`strokeDashOffset`属性接收一个单独的数字，参照属性那一页来获取特定的用法详情。  
 
 ```javascript
@@ -99,5 +99,5 @@ $('canvas').drawLine({
 ```
 
 ## Vectors 向量
-Instead of the drawLine() method, you can also plot line segments using the drawVector() method (which draws lines using vectors rather than (x, y) coordinates).  
+Instead of the `drawLine()` method, you can also plot line segments using the [`drawVector()`](https://projects.calebevans.me/jcanvas/docs/vectors/) method (which draws lines using vectors rather than (x, y) coordinates).  
 你也可以使用`drawVector()`方法（此方法使用向量，而不使用xy坐标来绘制直线）代替`drawLine()`方法，绘制线段。  
