@@ -15,9 +15,10 @@ jCanvas对象包含了下边的属性/方法：
 `extend`: a method for extending jCanvas with custom methods.  
 `extend`：用来扩展jCanvas自定义方法的方法  
 
-## Overriding jCanvas defaults 重载jCanvas默认设置
+## Overriding jCanvas defaults 覆盖jCanvas默认设置
 
 If you wish to override any of jCanvas’s default property values, set the properties explicitly or use jQuery’s `$.extend`:    
+如果你想覆盖jCanvas的默认属性值的话，就显式地设置那些属性，或者使用jQuery的`$.extend`方法：    
 
 ```javascript
 $.jCanvas.defaults.fromCenter = false;
