@@ -66,20 +66,39 @@ $('canvas').drawRect({
 });
 ```
 
-To dynamically add an existing layer to a group, use the addLayerToGroup() method.   
+To dynamically add an existing layer to a group, use the `addLayerToGroup()` method.   
 想要动态地将已有层添加到一个组中，请使用`addLayerToGroup()`方法。   
 
-`$('canvas').addLayerToGroup('box', 'myBoxes');`
+```javascript
+$('canvas').drawRect({
+  layer: true,
+  name: 'box',
+  fillStyle: '#585',
+  x: 100, y: 100,
+  width: 100, height: 50
+});
+$('canvas').addLayerToGroup('box', 'myBoxes');
+```
 
-To dynamically remove an existing layer from a group, use the removeLayerFromGroup() method. Note that this does not remove the layer from jCanvas.   
+To dynamically remove an existing layer from a group, use the `removeLayerFromGroup()` method. Note that this does not remove the layer from jCanvas.   
 想要动态的从一个组中删除已有层，请使用`removeLayerFromGroup()`方法。注意，此操作不会将层从jCanvas中删除。   
 
-`$('canvas').removeLayerFromGroup('box', 'myBoxes');`
+```javascript
+$('canvas').drawRect({
+  layer: true,
+  groups: ['myBoxes'],
+  name: 'box',
+  fillStyle: '#585',
+  x: 100, y: 100,
+  width: 100, height: 50
+});
+$('canvas').removeLayerFromGroup('box', 'myBoxes');
+```
 
 ## Hiding layers 隐藏层
-To temporarily hide a layer, set its visible property to false. This also will prevent any of the layer's events from triggering.  
+To temporarily hide a layer, set its `visible` property to `false`. This also will prevent any of the layer's events from triggering.  
 想要临时隐藏层，就把它的`visible`属性设置成`false`。这也会阻止任意的本层事件的触发。  
-To show the layer again, set its visible property to true.  
+To show the layer again, set its `visible` property to `true`.  
 要再次显示这个层，就把`visible`属性设置成`true`。  
 
 ```javascript
@@ -94,9 +113,9 @@ $('canvas').drawRect({
 ```
 
 ## Function layers 功能层
-Instead of an object, the addLayer() method accepts a function using the fn property (this function will run when the layer is drawn). The function also accepts one parameter: the canvas context.
-jCanvas refers to these types of layers as function layers   
-取代对象（作为参数），`addLayer()`方法使用`fn`属性接收一个函数（这个函数会在层绘制时运行），这个函数也接收一个参数：画布语境。jCanvas将这类层视为功能层。  
+Instead of an object, the `addLayer()` method accepts a function using the `fn` property (this function will run when the layer is drawn). The function also accepts one parameter: the canvas context.
+取代对象（作为参数），`addLayer()`方法使用`fn`属性接收一个函数（这个函数会在层绘制时运行），这个函数也接收一个参数：画布语境。   jCanvas refers to these types of layers as function layers.      
+jCanvas将这类层视为功能层。  
 
 ```javascript
 // Create a named function layer 创建一个命名的功能层
@@ -111,7 +130,7 @@ $('canvas').addLayer({
 .drawLayers();
 ```
 
-This also works when using the draw() method and the layer property.  
+This also works when using the `draw()` method and the `layer` property.  
 这种做法在使用`draw`方法和`layer`属性时也奏效。  
 
 ```javascript
@@ -127,7 +146,7 @@ $('canvas').draw({
 ```
 
 ## Setting a layer's index 设置一个层的索引
-You can also set a layer's index (in the current layers array) using the index property.   
+You can also set a layer's index (in the current layers array) using the `index` property.   
 你也可以使用`index`属性来设置一个层的索引（在当前的层数组中）。  
 
 ```javascript
@@ -161,8 +180,11 @@ $('canvas')
 Keep in mind that a layer's index cannot be greater than the current number of layers. Therefore, you couldn't assign the first layer an index, because there are no other existing layers at that moment.  
 记住，层的索引不可以比当前层的数量大。因此你不能给第一个层分配索引，因为此刻还不存在其它的层。  
 
+You can also use a negative index; a value of `-1` will insert the layer before the last.   
+你也可以使用一个负的索引，值`-1`会将新层插入到最后一个层的前边（看代码的意思应该是最底下的层下面，就是z轴更小的意思）。   
+
 ## Storing Data 保存数据
-You can also store arbitrary data on any jCanvas layer using the data property.  
+You can also store arbitrary data on any jCanvas layer using the `data` property.  
 你也可以使用`data`属性来在jCanvas层上保存任意信息。  
 
 ```javascript
