@@ -196,7 +196,7 @@ Values: 'normal', 'bold', 'italic', 'bold italic'
 值：普通，加粗，倾斜，加粗并倾斜  
 
 ### fromCenter 从中心（绘制）
-Description: If the x and y properties lie at the center of a shape (rather than the top-left corner)  
+Description: If the `x` and `y` properties lie at the center of a shape (rather than the top-left corner)  
 描述：x及y属性是否位于图形的中心（而不是左上角）  
 Methods: drawArc(), drawEllipse(),drawRect(), drawImage(), drawText(),setPixels()  
 Values: true, false  
@@ -237,7 +237,7 @@ Values: 0
 值：false, true  
 
 ### intersects 交集
-Description: A read-only layer property which is true if the cursor coordinates lie within the layer and false when they do not   
+Description: A read-only layer property which is `true` if the cursor coordinates lie within the layer and `false` when they do not   
 描述：一个只读的属性，如果指针坐标位于层内的时候为`true`，否则为`false`   
 Methods: All drawing methods   
 方法：所有绘图方法   
@@ -279,7 +279,7 @@ Values: null, any number
 值：null，任意数字  
 
 ### miterLimit 边线限制
-Description: The distance between the inner and outer corner of two lines. For an example, see Mozilla's demo page  
+Description: The distance between the inner and outer corner of two lines. For an example, see [Mozilla's demo page](https://developer.mozilla.org/samples/canvas-tutorial/4_8_canvas_miterlimit.html)  
 描述：两条线的里角与外角的距离，点击链接以查看示例  
 Methods: All drawing methods  
 方法：所有的绘制方法  
@@ -332,13 +332,13 @@ Values: 'repeat', 'repeat-x', 'repeat-y', 'no-repeat'
 
 ### respectAlign 某方向对齐
 Description: Ensures that the text's (x, y) coordinates are in line with either the left or right margin (depending of the value of the align property)  
-描述：确定文本的x,y坐标与左边缘或右边缘一致（取决于align属性的值）  
+描述：确定文本的(x,y)坐标与左边缘或右边缘一致（取决于align属性的值）  
 Methods: drawText()  
 Values: true, false  
 
 ### restrictDragToAxis 拖拽与轴线对齐
 Description: Restricts the dragging of a layer to the specified axis   
-限制层的拖拽与指定轴对齐   
+描述：限制层的拖拽与指定轴对齐   
 Methods: pattern()   
 Values: null, 'x', 'y'   
 
@@ -560,6 +560,24 @@ Methods: All drawing methods
 方法：所有的绘图方法  
 Values: null, 'rectangle', 'arc', 'circle','ellipse', 'polygon', 'line', 'vector','quadratic', 'bezier', 'image', 'text','function'  
 值：null，矩形，圆弧，圆，椭圆，多边形，线，向量，二次曲线，贝塞尔曲线，图像，文本，函数  
+
+### updateDragX 横向拖拽更新
+
+Description: A callback function that modifies the x-value of a layer while it’s being dragged; receives `layer` and `x` as arguments; must return a new x-value   
+描述：一个回调函数，它会修改一个被拖拽层的x值，接收`layer`及`x`作为参数，必须返回一个新的x值   
+Methods: All drawing methods   
+方法：所有绘图方法   
+Values: null, any function   
+值：null，或任意函数
+
+### updateDragY 纵向拖拽更新
+
+Description: A callback function that modifies the y-value of a layer while it’s being dragged; receives `layer` and `y` as arguments; must return a new y-value   
+描述：一个回调函数，它会修改一个被拖拽层的y值，接收`layer`及`y`作为参数，必须返回一个新的y值   
+Methods: All drawing methods   
+方法：所有绘图方法   
+Values: null, any function   
+值：null，或任意函数
 
 ### visible 可见性
 Description: If a jCanvas layer is drawn on the canvas  
