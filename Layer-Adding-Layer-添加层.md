@@ -1,14 +1,10 @@
 # Adding layers 添加层
-The jCanvas Layer API provides each canvas with a set of layers that you create. These layers provide a higher degree of interactivity on the canvas.    
-jcanvas层接口为每个画布提供了一个你创建的层的集合，这些层提供了画布上的高级交互效果。  
-Each layer can contain only one drawing (rectangle, arc, image, etc.). This is because each drawing is the layer object itself.  
-每个都只包含一个绘制结果（矩形，圆弧，图像等等）。这是因为每个绘制结果都是层对象本身。  
 
 ## Adding layers 添加层
-The addLayer() method adds a layer to the canvas in the form of an object or a function. The layer is not drawn after calling this method.  
-addLayer方法以对象或函数的形式，将一个层添加到画布中，这个层在调用本方法之后是不绘制的。  
-If the input is an object, you must specify the method property (i.e. the name of the method associated with the properties you specify).  
-如果输入的是一个对象，你必须指定方法属性（例如方法的名称与你指定的其它属性）。  
+The `addLayer()` method adds a layer to the canvas in the form of an object or a function. The layer is not drawn after calling this method.  
+`addLayer`方法以对象或函数的形式，将一个层添加到画布中，这个层在调用本方法之后是不绘制的。  
+If the input is an object, you must specify the `type` property (i.e. the type of drawing associated with the properties you specify).  
+如果输入的内容是一个对象，你就必须指定`type`属性（例如与你指定属性相关的绘制的类型）。  
 
 ```
 // Create a rectangle layer 创建一个矩形层
@@ -21,7 +17,7 @@ $('canvas').addLayer({
 .drawLayers();
 ```
 
-You can also add a layer using the layer property with any method.  
+You can also add a layer using the `layer` property with any method.  
 你也可以在任意方法中使用`layer`属性来添加一个层  
 
 ```
@@ -34,12 +30,12 @@ $('canvas').drawRect({
 });
 ```
 
-Because we are creating a layer and calling the drawRect() method simultaneously, this will also draw the layer.  
-因为我们同时创建一个层，并调用`drawRect()`方法，所以也会绘制出这个层。  
+Because we are creating a layer and calling the `drawRect()` method simultaneously, this will also draw the layer.  
+因为我们同时创建一个层，并且调用了`drawRect()`方法，所以这么做也会绘制出这个层。  
 
 ## Naming layers 给层命名
-To name a layer, use the name property. This name can be used later to retrieve, remove, or animate the layer. If the layer is a function, simply give the function a name when defining it (as shown below).  
-要给一个层命名，就要使用`name`属性。这个名称可以在后续操作中使用，用来访问、删除或动态化层。如果层是一个函数，那就简单地在定义它时，给这个函数一个名字，如下所示。  
+To name a layer, use the `name` property. This name can be used later to retrieve, remove, or animate the layer.   
+要给一个层命名，就要使用`name`属性。这个名称可以在后续操作中使用，用来访问、删除或动态化层。   
 
 ```
 // Create a named layer 创建一个命名的层
@@ -52,7 +48,7 @@ $('canvas').drawRect({
 });
 ```
 
-Note that the layer name must be unique (that is, no two layers on the canvas can have the same name). The layer name can not be a number, either.  
+Note that the layer `name` must be unique (that is, no two layers on the canvas can have the same name). The layer name can not be a number, either.  
 注意，层的名字必须是唯一的（也就是画布上没有两个层拥有相同的名字）。层的名字也不可以是一个数字。   
 
 ## Grouping layers 给层分组
