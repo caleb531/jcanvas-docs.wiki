@@ -1,11 +1,13 @@
 # Retrieving layers 访问层
 ## Retrieving a single layer 访问一个单独的层  
-You can retrieve a specific layer using the getLayer() method. You can pass it the index of the layer, or the layer's assigned name.  
+You can retrieve a specific layer using the `getLayer()` method. You can pass it the index of the layer, or the layer's assigned name.  
 你可以使用`getLayer()`方法来访问一个指定的层，你可以传入层的索引号或分配的名字。  
 
 ```javascript
 // Get the first layer获取第一个层
 $('canvas').getLayer(0);
+```
+```javascript
 // Get the layer whose name is 'myBox' 获取名字为myBox的层
 $('canvas').getLayer('myBox');
 ```
@@ -18,7 +20,7 @@ You can also retrieve the first layer whose names matches the given regular expr
 $('canvas').getLayer(/box/gi);
 ```
 
-Finally, a negative index is also acceptable, with -1 being the index of the last (topmost) layer.  
+Finally, a negative index is also acceptable, with `-1` being the index of the last (topmost) layer.  
 最后，负索引也可以接受，`-1`就是（最顶上的）最后一个层。  
 
 ```javascript
