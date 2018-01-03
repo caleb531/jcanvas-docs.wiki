@@ -181,7 +181,7 @@ Keep in mind that a layer's index cannot be greater than the current number of l
 记住，层的索引不可以比当前层的数量大。因此你不能给第一个层分配索引，因为此刻还不存在其它的层。  
 
 You can also use a negative index; a value of `-1` will insert the layer before the last.   
-你也可以使用一个负的索引，值`-1`会将新层插入到最后一个层的前边（看代码的意思应该是最底下的层下面，就是z轴更小的意思）。   
+你也可以使用一个负的索引，值`-1`会将新层插入到最后一个层的前边（就是变成倒数第2层，倒数第1层在最顶上）。   
 
 ## Storing Data 保存数据
 You can also store arbitrary data on any jCanvas layer using the `data` property.  
