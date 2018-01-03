@@ -1,6 +1,6 @@
-# Scaling the canvas 缩放画布
+# Scale the canvas 缩放画布
 ## Scaling the canvas context 缩放画布语境
-The scaleCanvas() method scales the canvas from the included point.  
+The `scaleCanvas()` method scales the canvas from the included point.  
 `scaleCanvas()`方法将画布从（画布）包含的点（参照此点）进行缩放。  
 
 ```javascript
@@ -16,8 +16,8 @@ $('canvas').scaleCanvas({
 .restoreCanvas();
 ```
 
-## The scale property（缩放）scale属性
-You can also set both the scaleX and scaleY properties using the scale property.  
+## The `scale` property（缩放）`scale`属性
+You can also set both the `scaleX` and `scaleY` properties using the `scale` property.  
 你也可以使用`scale`属性同时设置`scaleX`和`scaleY`属性。  
 
 ```javascript
@@ -33,7 +33,7 @@ $('canvas').scaleCanvas({
 ```
 
 ## Scaling an individual shape 缩放独立图形
-Rather than scaling the entire canvas, you can scale an individual shape using any of these three properties: scale, scaleX, orscaleY.  
+Rather than scaling the entire canvas, you can scale an individual shape using any of these three properties: `scale`, `scaleX`, or `scaleY`.  
 不用缩放整个画布，你可以用这三个属性`scale`，`scaleX`，`scaleY`来缩放独立图形。  
 
 ```javascript
@@ -59,7 +59,7 @@ $('canvas').scaleCanvas({
 });
 ```
 
-However, whenever you're done scaling the canvas, you must restore the transformation using the restoreCanvas() method.  
+However, whenever you're done scaling the canvas, you must restore the transformation using the `restoreCanvas()` method.  
 但无论何时，你完成缩放画布之后，你都必须恢复转换，使用`restoreCanvas()`方法。  
 
 ```javascript
