@@ -20,3 +20,14 @@ $('canvas').drawLayer('myBox');
 
 Please note that the drawLayer() method does not clear the canvas before drawing, unlike the drawLayers() method.   
 请注意，`drawLayer()`方法不会清除画布上之前画的内容，不像`drawLayers()`方法。    
+
+-----------------------
+
+# 上边的是之前的文档，下边的是最新的，就一句话
+
+The `drawLayers()` method clears the canvas, and draws the canvas’s layers.   
+`drawLayers()`方法会清空画布，然后绘制画布上的层。   
+
+```javascript
+$('canvas').drawLayers();
+```
