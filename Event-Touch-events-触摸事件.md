@@ -1,5 +1,5 @@
 # Touch Events 触摸事件
-jCanvas supports native touch events on iOS and Android using the touchstart, touchend, and touchmove events.  
+jCanvas supports native touch events on iOS and Android using the `touchstart`, `touchend`, and `touchmove` events.  
 jCanvas支持IOS跟安卓上本地触摸事件，使用`touchstart`，`touchend`，`touchmove`事件。  
 
 ```javascript
@@ -26,7 +26,7 @@ $('canvas').drawRect({
 });
 ```
 
-As a bonus, jCanvas will also convert existing mousedown, mouseup, and mousemove callbacks to their respective touch events on iOS and Android. In other words, jCanvas code that you've written for desktop browsers will be automatically optimized for mobile browsers on iOS and Android.   
+As a bonus, jCanvas will also convert existing `mousedown`, `mouseup`, and `mousemove` callbacks to their respective touch events on iOS and Android. In other words, jCanvas code that you've written for desktop browsers will be automatically optimized for mobile browsers on iOS and Android.   
 除此之外，jCanvas也将已经存在的`mousedown`，`mouseup`和`mousemove`回调函数，转化成在IOS和安卓上的对应的触摸事件。换句话说，你为桌面浏览器编写的jCanvas代码，会被自动优化成适合IOS及安卓浏览器（的代码）。   
 
 ```javascript
