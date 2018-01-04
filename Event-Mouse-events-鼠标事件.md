@@ -27,7 +27,7 @@ $('canvas').drawPolygon({
 ## Multiple layers with events 带有事件的多重层
 This example utilizes multiple layers with events attached.   
 本例使用了附加了事件的多重层。   
-When calling the animateLayer() method, you should pass it the layer object to animate that particular layer. Failing to do so will animate the first layer by default.   
+When calling the `animateLayer()` method, you should pass it the layer object to animate that particular layer. Failing to do so will animate the first layer by default.   
 当调用`animateLayer()`方法时，你应该将层对象传进去，以动态化那个指定的层。如果失败的话，默认会动态化第一个层。   
 
 ```javascript
@@ -50,8 +50,8 @@ for (var i=0; i<5; i+=1) {
 }
 ```
 
-## The mouseover and mouseout events 鼠标悬停及移出事件
-The mouseover and mouseout can be used separately, or together.   
+## The `mouseover` and `mouseout` events 鼠标悬停及移出事件
+The `mouseover` and `mouseout` can be used separately, or together.   
 `mouseover`及`mouseout`可以分别使用或一起使用。   
 
 ```javascript
