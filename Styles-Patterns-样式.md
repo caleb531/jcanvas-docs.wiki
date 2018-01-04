@@ -1,5 +1,5 @@
 # Patterns 样式
-The createPattern() method returns a canvas pattern object, which can be used as a fill or stroke style for any drawing.  
+The `createPattern()` method returns a canvas pattern object, which can be used as a fill or stroke style for any drawing.  
 `createPattern()`方法返回一个画布样式对象，它可以用作任意绘图的填充或描边样式。  
 
 ```javascript
@@ -43,7 +43,7 @@ var patt = $('canvas').createPattern({
 ## Creating a pattern using a function 使用函数来创建样式
 As of version 5.3, anything that can be drawn on the canvas can also be used as a pattern.  
 在版本5.3中，任何画在画布上的东西都可以用作样式。  
-To do so, use a function as the value of the source property. In your function, you may draw using jCanvas methods, or utilize the given canvas context. Also ensure you give the pattern a width and a height.  
+To do so, use a function as the value of the `source` property. In your function, you may draw using jCanvas methods, or utilize the given canvas context. Also ensure you give the pattern a `width` and a `height`.  
 为了达到这点，要使用一个函数作为`source`属性的值。在你的函数中，你可以使用`jCanvas`方法或使用给定的画布语境画图，你同时要保证给定了样式的`width`和`height`属性。  
 Finally, if you would rather use a existing canvas element, feel free to do so using the source property.  
 最后，如果你想要使用一个已有的画布元素，可以使用`source`属性来随意达到这种效果。  
