@@ -1,7 +1,7 @@
 # Gradients 过渡色
-The createGradient() method returns a canvas gradient object, which is used as a fill or stroke style.
+The `createGradient()` method returns a canvas gradient object, which is used as a fill or stroke style.
 `createGradient()`方法返回一个画布过渡色对象，它可以用作填充或描边（笔触）。  
-Gradient colors are defined using c1, c2, c3, and so on. Optional color stops are defined using s1, s2, s3, and so on (and can be any number from 0 through 1).  
+Gradient colors are defined using `c1`, `c2`, `c3`, and so on. Optional color stops are defined using `s1`, `s2`, `s3`, and so on (and can be any number from 0 through 1).  
 过渡色使用`c1`,`c2`,`c3`等等来定义。可以选择使用`s1`,`s2`,`s3`（可以是0到1之间的任何数字）等等来定义色彩停点。  
 
 ## Linear 线性过渡
@@ -19,6 +19,8 @@ $('canvas').drawArc({
   x: 50, y: 50,
   radius: 30
 });
+```
+```javascript
 var linear = $('canvas').createGradient({
   x1: 0, y1: 20,
   x2: 0, y2: 80,
@@ -34,7 +36,7 @@ $('canvas').drawArc({
 ```
 
 ## Radial 径向过渡
-Radial gradients are created when the r1 or r2 properties are defined.  
+Radial gradients are created when the `r1` or `r2` properties are defined.  
 径向过渡是使用定义`r1`或`r2`属性来创建的。   
 
 ```javascript
