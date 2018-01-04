@@ -1,5 +1,5 @@
 # Shadows 阴影
-To create a generic shadow, use the shadowColor and shadowBlur properties:  
+To create a generic shadow, use the `shadowColor` and `shadowBlur` properties:  
 要创建一个通用的阴影，要使用`shadowColor`和`shadowBlur`属性  
 
 ```javascript
@@ -13,7 +13,7 @@ $('canvas').drawArc({
 ```
 
 ## Offset Position 偏移位置
-The shadow can be offset relative to itself using the shadowX and shadowY properties:  
+The shadow can be offset relative to itself using the `shadowX` and `shadowY` properties:  
 阴影可以使用`shadowX`和`shadowY`属性来相对于它本身偏移。  
 
 ```javascript
