@@ -57,18 +57,21 @@ Note that when using methods such as the `setLayerGroup()` method, a change even
 注意，当使用诸如`setLayerGroup()`的方法时，组内每个层都会触发一次`change`事件。  
 
 ## The `move` event（移动）`move`事件
-The `move` event fires when a layer is moved to a new position using the `moveLayer()` method.   
-当使用`moveLayer()`方法将一个层移动到一个新位置时，触发`move`事件。  
+The `move` event fires when a layer is moved to a new position using the `moveLayer()` method (or indirectly via `moveLayers()` or `moveLayerGroup()`).   
+当使用`moveLayer()`方法（或不直接通过`moveLayers()`或`moveLayerGroup()`方法）将一个层移动到一个新位置时，触发`move`事件。  
 
 ```javascript
 $('canvas').drawRect({
+  layer: true,
+  name: 'box',
   fillStyle: '#6c0',
   x: 100, y: 100,
   width: 100, height: 100,
   move: function(layer) {
-    // code to run when layer is moved 层被移动时运行的代码
+    // code to run when layer's order on canvas is changed 当层在画布上的顺序改变时要运行的代码
   }
 });
+$('canvas').moveLayer('box', 2);
 ```
 
 ## Animation events 动画事件
